@@ -1,0 +1,204 @@
+:root {
+  --bg:        #050a14;
+  --surface:   #0b1628;
+  --border:    #1a3a5c;
+  --accent:    #00c8ff;
+  --accent2:   #ff6b35;
+  --text:      #c8dff0;
+  --text-dim:  #6a8faa;
+  --heading:   #e8f4ff;
+  --nav-bg:    #071020;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Crimson Pro', Georgia, serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(0,100,200,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(0,200,255,0.05) 0%, transparent 50%);
+}
+
+.page-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: 0 0 60px rgba(0,200,255,0.06);
+}
+
+header {
+  background: var(--nav-bg);
+  border-bottom: 1px solid var(--border);
+  padding: 18px 36px;
+  overflow: hidden;
+}
+
+header .site-title {
+  float: left;
+  font-family: 'Orbitron', monospace;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  line-height: 1;
+  padding-top: 4px;
+}
+
+nav {
+  float: right;
+}
+
+nav a {
+  display: inline-block;
+  margin-left: 28px;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 2px;
+  color: var(--text-dim);
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color .2s;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.hero {
+  background: linear-gradient(135deg, #071020 0%, #0d1f3a 60%, #071830 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 28px 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 70% 50%, rgba(0,200,255,0.12) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero h1 {
+  font-family: 'Orbitron', monospace;
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--heading);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  line-height: 1.2;
+  position: relative;
+}
+
+.hero p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: var(--text-dim);
+  font-style: italic;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.content-area {
+  padding: 32px 36px 40px;
+  overflow: hidden;
+}
+
+.sidebar {
+  float: left;
+  width: 200px;
+  margin-right: 28px;
+}
+
+.sidebar .img-box {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(135deg, #0d2040, #0a3060);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.sidebar .caption {
+  margin-top: 14px;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text);
+  text-align: justify;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+
+.sidebar .caption strong {
+  display: block;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.main-col {
+  overflow: hidden;
+}
+
+.article-section {
+  margin-bottom: 26px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid rgba(26,58,92,0.5);
+}
+
+.article-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.article-section h2 {
+  font-family: 'Orbitron', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.article-section p {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text);
+  text-align: justify;
+  margin-bottom: 10px;
+}
+
+.article-section p:last-child { margin-bottom: 0; }
+
+footer {
+  background: var(--nav-bg);
+  border-top: 1px solid var(--border);
+  padding: 14px 36px;
+  overflow: hidden;
+}
+
+footer span {
+  float: left;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
